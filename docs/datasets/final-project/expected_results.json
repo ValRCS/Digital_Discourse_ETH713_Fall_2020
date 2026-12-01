@@ -1,0 +1,30 @@
+{
+  "fixture": "../corpus-analysis/sample_media_corpus.json",
+  "filter": {
+    "language": "en"
+  },
+  "term": "climate",
+  "options": {
+    "lower": true,
+    "stop": false
+  },
+  "groups": [
+    {
+      "source": "Environmental bulletin",
+      "documents": 6,
+      "tokens": 57,
+      "retained": 57,
+      "count": 8,
+      "per1000": 140.35087719298247
+    },
+    {
+      "source": "Business bulletin",
+      "documents": 6,
+      "tokens": 64,
+      "retained": 64,
+      "count": 4,
+      "per1000": 62.5
+    }
+  ],
+  "hit_count": 12
+}

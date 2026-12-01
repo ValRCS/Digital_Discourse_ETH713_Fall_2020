@@ -1,0 +1,6 @@
+field,type,description,example,required,missing_value_policy
+id,string,Stable document identifier,doc-001,yes,reject missing IDs
+language,string,Language code,lv,yes,document unknown separately
+text,string,Permitted document text,Example text,yes,flag missing or empty
+source,string,Source name,Example publication,yes,record unknown
+year,integer,Publication year,2025,no,leave empty

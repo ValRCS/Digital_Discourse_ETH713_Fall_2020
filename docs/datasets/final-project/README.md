@@ -1,0 +1,3 @@
+# Week 08 research templates and regression fixture
+
+The seven editable templates are instructional scaffolds, not current assessment requirements. No personal data is included. The dashboard reuses the Week 06 synthetic media corpus and the separate Week 07 synthetic sentiment corpus, both CC0; see their README files for provenance. The default expected results are for English Week 06, query `climate`, NFC + lowercase, no stopword filtering. Term rates use all normalized tokens; optional stopword removal affects only retained top terms. The notebook embeds four different CC0 synthetic texts so it can run offline; its optional input can use the existing Week 06 JSON. Do not infer real media prevalence or model validity from synthetic data.

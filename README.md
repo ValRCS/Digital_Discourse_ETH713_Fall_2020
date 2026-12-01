@@ -7,7 +7,7 @@
 
 [GitHub Pages course companion](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/)  · [Website source and maintenance instructions](docs/README.md).
 
-The static website provides interactive Weeks 01–07, additional lesson outlines, resource links and a playground roadmap. The notebooks remain the executable teaching materials.
+The static website provides interactive Weeks 01–08, resource links and a playground roadmap. The notebooks remain the executable teaching materials.
 
 [Week 01 — Python foundations (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/01-python-introduction/index.html) · [Existing introduction notebook](Python_Introduction.ipynb).
 
@@ -18,6 +18,8 @@ The static website provides interactive Weeks 01–07, additional lesson outline
 [Week 06 — Corpus analysis (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/06-corpus-analysis/index.html) · [Synthetic corpus](docs/datasets/corpus-analysis/sample_media_corpus.json).
 
 [Week 07 — Sentiment analysis (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html) · [Synthetic annotated corpus](docs/datasets/sentiment-analysis/sample_sentiment_corpus.json) · [Existing LLM notebook](OpenAI/OpenAI.ipynb).
+
+[Week 08 — Final project (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/08-final-project/) · [2026 research companion notebook](Digital_Discourse_Final_Project_2026.ipynb) · [Research templates](docs/datasets/final-project/README.md).
 
 ## 2026 technical teaching sequence — DE0823 (legacy ETH713)
 

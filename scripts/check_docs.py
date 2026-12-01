@@ -131,6 +131,23 @@ def main():
             problems.append("Week 03 source revision missing")
     except (OSError, ValueError, TypeError, KeyError) as exc:
         problems.append(f"Invalid Week 03 fixture: {exc}")
+    project = DOCS / "datasets" / "final-project"
+    for name in ("research_plan.md", "corpus_manifest.json", "data_dictionary.csv",
+                 "analysis_log.md", "reproducibility_checklist.md", "report_outline.md", "README.md"):
+        if not (project / "templates" / name).is_file():
+            problems.append(f"Missing Week 08 template: {name}")
+    try:
+        manifest = json.loads((project / "templates" / "corpus_manifest.json").read_text(encoding="utf-8"))
+        expected = json.loads((project / "expected_results.json").read_text(encoding="utf-8"))
+        if manifest["schema_version"] != 1 or manifest["document_count"] is not None:
+            problems.append("Invalid Week 08 manifest template")
+        if expected["hit_count"] != sum(g["count"] for g in expected["groups"]):
+            problems.append("Invalid Week 08 expected results")
+        notebook = json.loads((ROOT / "Digital_Discourse_Final_Project_2026.ipynb").read_text(encoding="utf-8"))
+        if notebook["nbformat"] != 4 or not any(c["cell_type"] == "code" for c in notebook["cells"]):
+            problems.append("Invalid Week 08 notebook")
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        problems.append(f"Invalid Week 08 resource: {exc}")
     if not pages:
         problems.append("No HTML pages found")
     print(f"Checked {len(pages)} HTML pages and {checked} local/canonical references.")

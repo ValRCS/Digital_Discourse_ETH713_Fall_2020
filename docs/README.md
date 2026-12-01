@@ -17,9 +17,9 @@ GitHub Settings → Pages → Deploy from a branch → main → /docs. Expected 
 ## Structure and status
 
 - index.html: course landing page and technical lesson index.
-- lessons/01-... through 08-...: permanent, year-independent lesson URLs; Weeks 01–07 are full interactive lessons; Week 08 remains an outline.
+- lessons/01-... through 08-...: permanent, year-independent lesson URLs; Weeks 01–08 are full interactive lessons.
 - assets/css/: responsive shared design and print styles.
-- assets/js/: shared theme, local progress, code copying and formative quizzes. Weeks 01–07 use dedicated JavaScript and CSS.
+- assets/js/: shared theme, local progress, code copying and formative quizzes. Weeks 01–08 use dedicated JavaScript and CSS.
 - assets/img/: local SVG course and Week 05 illustrations and favicon; future lesson illustrations should be optimized and have appropriate alternative text.
 - resources/: notebook links, getting started, research workflow.
 - datasets/: catalogue of existing source files, with provenance notes.
@@ -79,3 +79,9 @@ A 90-minute core at `lessons/01-python-introduction/` covers eight sections and 
 ## Week 03 Version 1 · 25 November 2026
 
 90-minute core with six labs (Unicode, boundaries, tokenization, dictionary counting, frequency explorer, relative counts), 12 formative quizzes, five Python exercises, eight optional reference topics, research exercise and local progress. The canonical CountingWords_2026 notebook is unchanged. Local excerpts and synthetic examples have pinned source ranges and provenance. Browser uses JavaScript NFC, lowercasing and Unicode letter runs (not exact Python casefold or regex parity). Filtered rates use the original token denominator; all/filtered TSV and settings JSON are downloadable. Verify `python scripts/check_docs.py`, `node --check docs/assets/js/week03-text-model.js`, `node --check docs/assets/js/week03-text-processing.js`, `node scripts/test_week03.js`, `node scripts/test_week03_ui.js`, `python scripts/test_week03_python.py`. Serve over HTTP; smoke-test real browser sample loading, six labs, exports, copy, quizzes, theme, keyboard and small screens. The UI tests use a simulated DOM, not a graphical browser. The notebook's Colab-specific download cell remains unchanged.
+
+## Week 08 Version 1 · 1 December 2026
+
+90-minute core with eight laboratories, fifteen optional reference topics, fifteen formative questions, six project scenarios, a twelve-item checklist and seven downloadable research templates. Reuses separate Week 06 and Week 07 synthetic fixtures, with exact-token rates, KWIC, chart and JSON export. Browser JavaScript does not execute Python or query an external service. Manifest saving is opt-in and local; reset removes the local copy. The new `Digital_Discourse_Final_Project_2026.ipynb` is an offline methodological companion with optional pandas/matplotlib; historical project notebook and current assessment authority (Moodle/ORTUS) are unchanged. Teaching date remains provisional.
+
+Verify `python scripts/check_docs.py`, `node --check docs/assets/js/week08-project-model.js`, `node --check docs/assets/js/week08-final-project.js`, `node scripts/test_week08.js`, and `python scripts/test_week08_python.py`. Serve over HTTP and smoke-test all eight labs, dataset switching, raw/rate chart, empty/invalid searches, manifest save/load/reset/download, quiz, keyboard, themes, mobile layout and notebook links. External availability and graphical browser behavior require separate checks.
