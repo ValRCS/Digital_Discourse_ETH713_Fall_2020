@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "label",
+    "annotations"
+  ],
+  "properties": {
+    "label": {
+      "type": "string",
+      "enum": [
+        "positive",
+        "neutral",
+        "negative",
+        "mixed",
+        "unclear"
+      ]
+    },
+    "annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "speaker",
+          "polarity",
+          "stance",
+          "frame",
+          "evidence"
+        ],
+        "properties": {
+          "target": {
+            "type": "string"
+          },
+          "speaker": {
+            "type": "string"
+          },
+          "polarity": {
+            "type": "string",
+            "enum": [
+              "positive",
+              "neutral",
+              "negative",
+              "mixed",
+              "unclear"
+            ]
+          },
+          "stance": {
+            "type": "string",
+            "enum": [
+              "support",
+              "oppose",
+              "neutral",
+              "unclear",
+              "not_applicable"
+            ]
+          },
+          "frame": {
+            "type": "string",
+            "enum": [
+              "economic",
+              "environmental",
+              "social",
+              "governance",
+              "other",
+              "unclear",
+              "not_applicable"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

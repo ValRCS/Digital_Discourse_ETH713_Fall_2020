@@ -1,0 +1,10 @@
+{
+  "mode": "offline_fixture",
+  "model": "none (simulation)",
+  "provider": "none",
+  "created": "2026-12-02",
+  "schema_version": "2.0",
+  "prompt_version": "2.0",
+  "source": "sample_sentiment_corpus.json",
+  "limitations": "Predictions constructed from reference labels with deliberately inserted disagreements. Not actual inference or evidence of performance."
+}

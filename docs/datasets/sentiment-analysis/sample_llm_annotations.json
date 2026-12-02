@@ -1,0 +1,1493 @@
+{
+  "metadata": {
+    "mode": "offline_fixture",
+    "model": "none (simulation)",
+    "provider": "none",
+    "created": "2026-12-02",
+    "schema_version": "2.0",
+    "prompt_version": "2.0",
+    "source": "sample_sentiment_corpus.json",
+    "limitations": "Predictions constructed from reference labels with deliberately inserted disagreements. Not actual inference or evidence of performance."
+  },
+  "runs": [
+    {
+      "metadata": {
+        "mode": "offline_fixture",
+        "model": "none (simulation)",
+        "provider": "none",
+        "created": "2026-12-02",
+        "schema_version": "2.0",
+        "prompt_version": "2.0",
+        "source": "sample_sentiment_corpus.json",
+        "limitations": "Predictions constructed from reference labels with deliberately inserted disagreements. Not actual inference or evidence of performance.",
+        "run_id": "simulation-1"
+      },
+      "records": [
+        {
+          "document_id": "sentiment-001",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-002",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "bus service",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The cleaner buses are a welcome benefit for residents."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-003",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "implementation",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The pilot programme was successful and improves air quality."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-004",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "grant or regulation",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The grants are a good investment in affordable transport."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-005",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "energy plan",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The new charging network is wonderful for local businesses."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-006",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-007",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-008",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-009",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-010",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-011",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "energy plan",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The survey includes responses from twenty firms."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-012",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-013",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "transport policy",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The transport scheme is terrible and wasteful."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-014",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "bus service",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The policy is not good for rural communities."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-015",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-016",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "grant or regulation",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The new regulation is unfair and expensive."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-017",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "energy plan",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The failed energy plan is a disappointing result."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-018",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "business infrastructure",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The proposal creates a serious risk for small firms."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-019",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "transport policy",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The bus service is good, but the tickets are expensive."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-020",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "bus service",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The policy improves air quality, although the timetable is poor."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-021",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "implementation",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The cleaner buses are wonderful, but the rollout was disastrous."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-022",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-023",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "energy plan",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The plan has benefits for investors and risks for workers."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-024",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "business infrastructure",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The new infrastructure is excellent, but maintenance is terrible."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-025",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "transporta politika",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Jaunā transporta politika ir lieliska un uzlabo gaisa kvalitāti."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-026",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-027",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "ieviešana",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Izmēģinājuma programma ir veiksmīga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-028",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "atbalsts vai regulējums",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Atbalsta programma ir laba ziņa uzņēmumiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-029",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-030",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "uzņēmumu infrastruktūra",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Energoefektivitātes plāns ir izcils."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-031",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "transporta politika",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Dome otrdien publicēja transporta politikas dokumentu."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-032",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-033",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-034",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-035",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-036",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-037",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "transporta politika",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Transporta programma ir briesmīga un nelietderīga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-038",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "autobusu satiksme",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Šī politika nav laba lauku iedzīvotājiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-039",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "ieviešana",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Lieliski, atkal kavēšanās autobusu satiksmē."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-040",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "atbalsts vai regulējums",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Jaunā regulējuma prasība ir netaisnīga un dārga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-041",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "enerģētikas plāns",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Enerģētikas plāna neveiksme ir vilšanās."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-042",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "uzņēmumu infrastruktūra",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Priekšlikums rada nopietnu risku mazajiem uzņēmumiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-043",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-044",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "autobusu satiksme",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Politika uzlabo gaisa kvalitāti, bet grafiks ir slikts."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-045",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "ieviešana",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Jaunie autobusi ir lieliski, bet ieviešana ir briesmīga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-046",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "atbalsts vai regulējums",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Atbalsta programma ir laba, bet pieteikšanās ir vilšanās."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-047",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "enerģētikas plāns",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Plāns sniedz ieguvumus, bet rada riskus darbiniekiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-048",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "uzņēmumu infrastruktūra",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Infrastruktūra ir izcila, bet uzturēšana ir slikta."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "mode": "offline_fixture",
+        "model": "none (simulation)",
+        "provider": "none",
+        "created": "2026-12-02",
+        "schema_version": "2.0",
+        "prompt_version": "2.0",
+        "source": "sample_sentiment_corpus.json",
+        "limitations": "Predictions constructed from reference labels with deliberately inserted disagreements. Not actual inference or evidence of performance.",
+        "run_id": "simulation-2"
+      },
+      "records": [
+        {
+          "document_id": "sentiment-001",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-002",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "bus service",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The cleaner buses are a welcome benefit for residents."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-003",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "implementation",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The pilot programme was successful and improves air quality."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-004",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "grant or regulation",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The grants are a good investment in affordable transport."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-005",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "energy plan",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The new charging network is wonderful for local businesses."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-006",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "business infrastructure",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The energy efficiency plan is great news for small firms."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-007",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "transport policy",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The council published the transport policy on Tuesday."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-008",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-009",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-010",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-011",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-012",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-013",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "transport policy",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The transport scheme is terrible and wasteful."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-014",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "bus service",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The policy is not good for rural communities."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-015",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "implementation",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Great, another delay to the bus service."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-016",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "grant or regulation",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The new regulation is unfair and expensive."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-017",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "energy plan",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The failed energy plan is a disappointing result."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-018",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "business infrastructure",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The proposal creates a serious risk for small firms."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-019",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "transport policy",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The bus service is good, but the tickets are expensive."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-020",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "bus service",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The policy improves air quality, although the timetable is poor."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-021",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "implementation",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The cleaner buses are wonderful, but the rollout was disastrous."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-022",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "grant or regulation",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The grant is helpful, but the application process is awful."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-023",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-024",
+          "language": "en",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "business infrastructure",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "The new infrastructure is excellent, but maintenance is terrible."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-025",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-026",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "autobusu satiksme",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Jaunie autobusi ir labs ieguvums iedzīvotājiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-027",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "ieviešana",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Izmēģinājuma programma ir veiksmīga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-028",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "atbalsts vai regulējums",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Atbalsta programma ir laba ziņa uzņēmumiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-029",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "enerģētikas plāns",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Jaunā uzlādes sistēma ir brīnišķīga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-030",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "uzņēmumu infrastruktūra",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Energoefektivitātes plāns ir izcils."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-031",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "transporta politika",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Dome otrdien publicēja transporta politikas dokumentu."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-032",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-033",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-034",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-035",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-036",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "neutral",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-037",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "transporta politika",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Transporta programma ir briesmīga un nelietderīga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-038",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "autobusu satiksme",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Šī politika nav laba lauku iedzīvotājiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-039",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "ieviešana",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Lieliski, atkal kavēšanās autobusu satiksmē."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-040",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "atbalsts vai regulējums",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Jaunā regulējuma prasība ir netaisnīga un dārga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-041",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "enerģētikas plāns",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Enerģētikas plāna neveiksme ir vilšanās."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-042",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "negative",
+            "annotations": [
+              {
+                "target": "uzņēmumu infrastruktūra",
+                "speaker": "unspecified",
+                "polarity": "negative",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Priekšlikums rada nopietnu risku mazajiem uzņēmumiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-043",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "positive",
+            "annotations": [
+              {
+                "target": "transporta politika",
+                "speaker": "unspecified",
+                "polarity": "positive",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Autobusu satiksme ir laba, bet biļete ir dārga."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-044",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "autobusu satiksme",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Politika uzlabo gaisa kvalitāti, bet grafiks ir slikts."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-045",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "unclear",
+            "annotations": []
+          }
+        },
+        {
+          "document_id": "sentiment-046",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "atbalsts vai regulējums",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Atbalsta programma ir laba, bet pieteikšanās ir vilšanās."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-047",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "enerģētikas plāns",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Plāns sniedz ieguvumus, bet rada riskus darbiniekiem."
+              }
+            ]
+          }
+        },
+        {
+          "document_id": "sentiment-048",
+          "language": "lv",
+          "status": "ok",
+          "annotation": {
+            "label": "mixed",
+            "annotations": [
+              {
+                "target": "uzņēmumu infrastruktūra",
+                "speaker": "unspecified",
+                "polarity": "mixed",
+                "stance": "not_applicable",
+                "frame": "not_applicable",
+                "evidence": "Infrastruktūra ir izcila, bet uzturēšana ir slikta."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
