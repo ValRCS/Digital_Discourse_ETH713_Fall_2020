@@ -71,3 +71,22 @@ for label, documents in corpora.items():
     tokens = [t for doc in documents for t in tokenize(doc)]
     count = tokens.count("climate")
     print(label, len(tokens), count, normalized_frequency(count, len(tokens)))
+
+# Version 3: work with the same corpus as the browser laboratories.
+# Run this downloaded file alongside sample_media_corpus.json, or from the repository.
+# Standard library only; the full Pandas workflow is in analysis/Corpus_Analysis_2026.ipynb.
+if __name__ == "__main__":
+    import json
+    from pathlib import Path
+    fixture_path = Path(__file__).with_name("sample_media_corpus.json")
+    if fixture_path.is_file():
+        records = json.loads(fixture_path.read_text(encoding="utf-8"))["records"]
+        english = [d for d in records if d["language"] == "en"]
+        for source in ("Environmental bulletin", "Business bulletin"):
+            docs = [tokenize(d["text"]) for d in english if d["metadata"]["source"] == source]
+            total = sum(map(len, docs))
+            count = sum(t.count("climate") for t in docs)
+            df_count = sum("climate" in t for t in docs)
+            print(source, total, count, df_count, normalized_frequency(count, total))
+    else:
+        print("Download sample_media_corpus.json beside this script for the corpus example.")
