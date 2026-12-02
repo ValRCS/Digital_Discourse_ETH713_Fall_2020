@@ -15,7 +15,7 @@ The static website provides interactive Weeks 01–08, resource links and a play
 
 [Week 03 — Text processing (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/03-text-processing/index.html) · [2026 notebook](TextProcessing/CountingWords_2026.ipynb).
 
-[Week 06 — Corpus analysis (interactive Version 2)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/06-corpus-analysis/index.html) · [Synthetic corpus](docs/datasets/corpus-analysis/sample_media_corpus.json).
+[Week 06 — Corpus analysis (interactive Version 4)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/06-corpus-analysis/index.html) · [Synthetic corpus](docs/datasets/corpus-analysis/sample_media_corpus.json).
 
 [Week 07 — Sentiment analysis (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html) · [Synthetic annotated corpus](docs/datasets/sentiment-analysis/sample_sentiment_corpus.json) · [Existing LLM notebook](OpenAI/OpenAI.ipynb).
 

@@ -30,8 +30,15 @@
   }
   const checks = [...document.querySelectorAll("[data-progress]")];
   function updateProgress() {
-    const output = document.querySelector("[data-progress-count]");
-    if (output) output.textContent = checks.filter(c => c.checked).length + " / " + checks.length + " items marked";
+    const marked = checks.filter(c => c.checked).length;
+    document.querySelectorAll("[data-progress-count]").forEach(output => {
+      output.textContent = marked + " / " + checks.length + " items marked";
+    });
+    document.querySelectorAll("[data-progress-bar]").forEach(bar => {
+      bar.max = Math.max(1, checks.length);
+      bar.value = marked;
+      bar.textContent = marked + " / " + checks.length;
+    });
   }
   checks.forEach(c => {
     c.checked = storage.get("progress:" + c.dataset.progress) === "1";
