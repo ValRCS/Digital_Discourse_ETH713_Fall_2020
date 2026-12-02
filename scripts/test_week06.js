@@ -18,3 +18,11 @@ assert.equal(M.neighbours(tiny,"climate",1).find(x=>x[0]==="policy")[1],2);
 assert(M.compare([],["climate"]).rows[0].rates.every(x=>x===null));
 for(const l of ["en","lv"]){const d=M.selectDocs(ds,l),q=l==="en"?"climate":"klimata";assert.deepEqual({tokens:d.flatMap(x=>M.tokens(x.text)).length,kwic:M.kwic(d,q).length,bigrams:M.ngrams(d,2),neighbours:M.neighbours(d,q,3),comparison:M.compare(d,[q])},expected[l]);}
 console.log("Week 06 JS checks passed");
+
+assert.equal(M.documentFrequency([{text:"a a"},{text:"a b"},{text:"b"}],"a"),2);
+assert.deepEqual(M.corpusFrequencies([{text:"a a b"},{text:"a"}])[0],{word:"a",count:3,total:4,rate:750,df:2,documents:2});
+assert.equal(M.ttr(1000,350),0.35);assert.equal(M.ttr(0,0),null);assert.equal(M.ttr(10,11),null);
+assert.deepEqual(M.association(40,10),{ratio:4,pmi:2});assert.equal(M.association(0,10),null);
+assert.equal(M.tsv(["word","count"],[["=SUM(1)",2],["a\tb",null]]),"word\tcount\n'=SUM(1)\t2\na b\t\n");
+const detailed=M.compareDetailed(M.selectDocs(ds,"en"),["climate"]);assert.deepEqual(detailed.documents,[6,6]);assert.deepEqual(detailed.rows[0].counts,[8,4]);assert.deepEqual(detailed.rows[0].df,[5,4]);
+console.log("Week 06 V2 analytical and export checks passed");
