@@ -15,20 +15,24 @@ The static website provides interactive Weeks 01–08, resource links and a play
 
 [Week 03 — Text processing (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/03-text-processing/index.html) · [2026 notebook](TextProcessing/CountingWords_2026.ipynb).
 
-[Week 06 — Corpus analysis (interactive Version 5)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/06-corpus-analysis/index.html) · [Synthetic corpus](docs/datasets/corpus-analysis/sample_media_corpus.json).
+[Week 06 — Corpus analysis (interactive Version 5)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/06-corpus-analysis/index.html) · [2026 notebook](analysis/Corpus_Analysis_2026.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/analysis/Corpus_Analysis_2026.ipynb) · [Synthetic corpus](docs/datasets/corpus-analysis/sample_media_corpus.json).
 
-[Week 07 — Sentiment analysis (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html) · [Synthetic annotated corpus](docs/datasets/sentiment-analysis/sample_sentiment_corpus.json) · [Existing LLM notebook](OpenAI/OpenAI.ipynb).
+**Week 07 — Sentiment analysis and LLM-assisted discourse analysis:** [2026 standalone workbook (Version 2.1)](OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [Interactive companion (Version 2)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html) · [Synthetic annotated corpus](docs/datasets/sentiment-analysis/sample_sentiment_corpus.json). Start with the 2026 notebook; [2025 LLM notebook (historical only)](OpenAI/OpenAI.ipynb) is retained for reference.
 
 [Week 08 — Final project (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/08-final-project/) · [2026 research companion notebook](Digital_Discourse_Final_Project_2026.ipynb) · [Research templates](docs/datasets/final-project/README.md).
 
 ## 2026 technical teaching sequence — DE0823 (legacy ETH713)
 
-| Technical week | Notebook | Colab |
-|---|---|---|
-| 2 · Foundation | [Notebooks and libraries](Using_Libraries_and_Notebooks_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/Using_Libraries_and_Notebooks_2026.ipynb) |
-| 3 · 4 November | [Text processing](TextProcessing/CountingWords_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/TextProcessing/CountingWords_2026.ipynb) |
-| 4 · 11 November | [JSON APIs](JSON_APIs/Using_JSON_APIs_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/JSON_APIs/Using_JSON_APIs_2026.ipynb) |
-| 5 · 25 November | [Web scraping](WebScraping/Web_Scraping_2026.ipynb) · [resources](WebScraping/README.md) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/WebScraping/Web_Scraping_2026.ipynb) |
+| Technical week | Notebook | Colab | Interactive lesson |
+|---|---|---|---|
+| 1 · Foundation | [Python foundations](Python_Introduction.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/Python_Introduction.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/01-python-introduction/index.html) |
+| 2 · Foundation | [Notebooks and libraries](Using_Libraries_and_Notebooks_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/Using_Libraries_and_Notebooks_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/02-notebooks-libraries/index.html) |
+| 3 · 4 November | [Text processing](TextProcessing/CountingWords_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/TextProcessing/CountingWords_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/03-text-processing/index.html) |
+| 4 · 11 November | [JSON APIs](JSON_APIs/Using_JSON_APIs_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/JSON_APIs/Using_JSON_APIs_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/04-json-apis/index.html) |
+| 5 · 25 November | [Web scraping](WebScraping/Web_Scraping_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/WebScraping/Web_Scraping_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/05-web-scraping/index.html) |
+| 6 · 2 December | [Corpus analysis](analysis/Corpus_Analysis_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/analysis/Corpus_Analysis_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/06-corpus-analysis/index.html) |
+| 7 · 9 December (planned) | [Sentiment analysis and LLM-assisted discourse analysis · v2.1](OpenAI/LLM_Discourse_Analysis_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/OpenAI/LLM_Discourse_Analysis_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html) |
+| 8 · Final project | [Research companion](Digital_Discourse_Final_Project_2026.ipynb) | [Open](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/Digital_Discourse_Final_Project_2026.ipynb) | [Lesson](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/08-final-project/index.html) |
 
 ## Tools
 
