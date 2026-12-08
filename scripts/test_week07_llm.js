@@ -18,6 +18,7 @@ const partial={metadata:{mode:"test"},records:F.runs[0].records.slice(0,1)};
 assert.equal(W.evaluate(D.records,partial,M,S).missing,47);
 assert.throws(()=>W.evaluate(D.records,{metadata:{},records:[partial.records[0],partial.records[0]]},M,S));
 assert.equal(W.evaluate(D.records,{metadata:{},records:[{...partial.records[0],language:"wrong"}]},M,S).invalid,1);
+assert.equal(W.evaluate(D.records,{metadata:{},records:[{...partial.records[0],status:"invalid"}]},M,S).invalid,1);
 const page=fs.readFileSync(path.join(__dirname,"../docs/lessons/07-sentiment-analysis/index.html"),"utf8"),ui=fs.readFileSync(path.join(__dirname,"../docs/assets/js/week07-llm.js"),"utf8");
 const ids=[...page.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
 for(const m of ui.matchAll(/\$\("([^"]+)"\)/g))assert(ids.includes("v2-"+m[1]),m[1]);

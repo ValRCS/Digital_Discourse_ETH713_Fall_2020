@@ -6,3 +6,8 @@ OpenAI is an artificial intelligence (AI) research laboratory consisting of the 
 
 You can apply for Beta here: https://openai.com/api/
 
+
+
+## RTU Week 07 · 2026 standalone workbook (v2.1)
+
+[LLM_Discourse_Analysis_2026.ipynb](LLM_Discourse_Analysis_2026.ipynb) · [Open in Colab](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [interactive companion](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/). Guided offline-first path, Google Colab Secrets and OpenRouter, simple HTTP request, structured validation, balanced bilingual mini-corpus, Pandas evaluation and exports. Four separate live flags default to False; no live inference by default. Optional extensions link to the [August 2026 BSSDH workshop](https://github.com/LNB-DH/BSSDH_2026_LLM_API_workshop/tree/main/notebooks). Run `python scripts/test_week07_llm_notebook.py` from the repository root with pandas and nbformat installed.

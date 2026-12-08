@@ -22,7 +22,7 @@ function evaluate(records,run,M,schema){
  if(!run||!run.metadata||typeof run.metadata!=="object"||!Array.isArray(run.records))throw Error("Expected metadata and records");
  const idx=new Map(),ids=new Set(records.map(r=>r.id));
  for(const item of run.records){if(!item||typeof item.document_id!=="string")throw Error("Missing document ID");if(idx.has(item.document_id))throw Error("Duplicate ID: "+item.document_id);idx.set(item.document_id,item);}
- const rows=records.map(r=>{const a=idx.get(r.id);let status="ok",predicted="unclear";if(!a)status="missing";else if(a.status!=="ok")status="failed";else if(a.language!==r.language||validate(a.annotation,r.text,schema).length)status="invalid";else predicted=a.annotation.label;return {id:r.id,text:r.text,actual:r.annotation.label,predicted,status};});
+ const rows=records.map(r=>{const a=idx.get(r.id);let status="ok",predicted="unclear";if(!a)status="missing";else if(a.status==="invalid")status="invalid";else if(a.status!=="ok")status="failed";else if(a.language!==r.language||validate(a.annotation,r.text,schema).length)status="invalid";else predicted=a.annotation.label;return {id:r.id,text:r.text,actual:r.annotation.label,predicted,status};});
  const matrix=M.matrixFrom(rows);
  return {rows,matrix,metrics:M.evaluate(matrix),missing:rows.filter(r=>r.status==="missing").length,failed:rows.filter(r=>r.status==="failed").length,invalid:rows.filter(r=>r.status==="invalid").length,extra:run.records.filter(r=>!ids.has(r.document_id)).length};
 }
