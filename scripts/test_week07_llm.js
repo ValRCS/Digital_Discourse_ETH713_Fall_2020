@@ -24,3 +24,26 @@ const ids=[...page.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Se
 for(const m of ui.matchAll(/\$\("([^"]+)"\)/g))assert(ids.includes("v2-"+m[1]),m[1]);
 assert(!/\.innerHTML\s*=/.test(ui));assert.equal([...page.matchAll(/<details id="advanced-/g)].length,12);
 console.log("Week 07 LLM fixtures, schema checks, request, cost, evaluation and static UI passed.");
+
+/* v2.2: shared sidebar contract, complete section coverage and workflow asset. */
+assert(page.includes('class="container lesson-layout"'));
+assert(page.includes('data-lesson-sidebar') && page.includes('data-lesson-content') && page.includes('data-lesson-panel open'));
+assert(page.includes('href="../../assets/css/lesson-sidebar.css"'));
+assert(page.includes('src="../../assets/js/lesson-sidebar.js"'));
+assert(!page.includes('class="w7-toc"'));
+const sidebar=page.match(/<aside class="lesson-sidebar"[\s\S]*?<\/aside>/)[0];
+const navTargets=[...sidebar.matchAll(/href="#([^"]+)" data-lesson-target="(core|optional)"/g)];
+assert.equal(navTargets.length,32);
+assert.equal(new Set(navTargets.map(m=>m[1])).size,32);
+for(const m of navTargets) assert(ids.includes(m[1]),"Missing sidebar target "+m[1]);
+for(const m of page.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)) assert(navTargets.some(n=>n[1]===m[1]&&n[2]==="core"),"Missing core section "+m[1]);
+for(const m of page.matchAll(/<details id="(advanced-[^"]+)"/g)) assert(navTargets.some(n=>n[1]===m[1]&&n[2]==="optional"),"Missing optional topic "+m[1]);
+assert(page.indexOf('<section id="workflow-overview">')<page.indexOf('<section id="objectives">'));
+assert(page.includes('src="../../assets/img/week07_llm_workflow.svg"'));
+assert(page.includes('href="../../assets/img/week07_llm_workflow.svg"'));
+assert(fs.readFileSync(path.join(__dirname,"../docs/assets/img/week07_llm_workflow.svg"),"utf8").includes('id="stage-8"'));
+assert.equal([...page.matchAll(/data-progress="/g)].length,6);
+assert(page.includes('id="learning-checklist"'));
+assert(page.includes('href="#learning-checklist"'));
+assert(page.includes('href="#lesson-contents"'));
+console.log("Week 07 sidebar coverage, workflow placement and existing checklist passed.");

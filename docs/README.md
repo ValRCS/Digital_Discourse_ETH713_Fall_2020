@@ -73,7 +73,9 @@ A 90-minute core at `lessons/01-python-introduction/` covers eight sections and 
 90-minute corpus analysis lesson with seven labs, 24 synthetic multilingual documents, 12 formative quizzes, six Python examples, glossary and research exercise. Shared filters apply to the corpus, KWIC, n-grams and neighbours; comparison includes both sources. Tokenization uses Unicode NFC and letter/mark/number runs. JS models do not execute Python. Notebook companion is deferred; teaching date 2 December is provisional. Run `python scripts/check_docs.py`, `node --check docs/assets/js/week06-corpus-model.js`, `node --check docs/assets/js/week06-corpus-analysis.js`, `node scripts/test_week06.js`, and `python scripts/test_week06_python.py`. Browser smoke test: serve via HTTP; test language and metadata filters, preprocessing, zero denominators, KWIC expansion, boundaries, co-occurrences, comparison, both themes, small screens and keyboard.
 
 
-## Week 07 — current Version 2 / notebook Version 2.1 · 8 December 2026
+## Week 07 — current Version 2.2 / notebook Version 2.1 · 9 December 2026
+
+Version 2.2 adds the shared Week 06-style sidebar (sticky desktop, collapsible narrow-screen contents, active section tracking and direct links to all 12 advanced topics), mobile return-to-contents links, and the same corpus-to-analysis SVG used in notebook Chapter 4.1. All 13 laboratories, data and notebook code remain unchanged.
 
 [Primary standalone 2026 notebook](../OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [Open in Colab](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [Interactive companion](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html). The current lesson has 13 labs; the workbook covers Colab Secrets, OpenRouter, structured annotation, a balanced bilingual sample, Pandas and evaluation. Offline by default. See the [Week 07 checks](../.github/workflows/week07-notebook.yml). The 2025 notebook is historical only.
 

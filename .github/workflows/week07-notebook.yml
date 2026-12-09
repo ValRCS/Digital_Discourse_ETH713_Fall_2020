@@ -8,6 +8,10 @@ on:
       - 'docs/datasets/sentiment-analysis/**'
       - 'docs/assets/js/week07*'
       - 'docs/assets/img/week07_llm_workflow.svg'
+      - 'docs/assets/js/lesson-sidebar.js'
+      - 'docs/assets/css/lesson-sidebar.css'
+      - 'docs/assets/css/week07-sentiment-analysis.css'
+      - 'scripts/test_lesson_sidebar.js'
       - 'docs/lessons/07-sentiment-analysis/**'
       - '.github/workflows/week07-notebook.yml'
   workflow_dispatch:
@@ -31,6 +35,7 @@ jobs:
         run: |
           node scripts/test_week07.js
           node scripts/test_week07_llm.js
+          node scripts/test_lesson_sidebar.js
           python scripts/test_week07_llm_notebook.py
           python scripts/test_week07_python.py
           python scripts/check_docs.py
