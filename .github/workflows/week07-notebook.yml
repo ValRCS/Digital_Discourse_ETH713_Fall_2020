@@ -7,6 +7,7 @@ on:
       - 'scripts/test_week07*'
       - 'docs/datasets/sentiment-analysis/**'
       - 'docs/assets/js/week07*'
+      - 'docs/assets/img/week07_llm_workflow.svg'
       - 'docs/lessons/07-sentiment-analysis/**'
       - '.github/workflows/week07-notebook.yml'
   workflow_dispatch:

@@ -10,6 +10,19 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     nb = nbformat.read(ROOT / "OpenAI" / "LLM_Discourse_Analysis_2026.ipynb", as_version=4)
     nbformat.validate(nb)
+    # Verify the static, notebook-linked workflow diagram without network access.
+    import xml.etree.ElementTree as ET
+    asset = ROOT / "docs/assets/img/week07_llm_workflow.svg"
+    diagram = ET.parse(asset).getroot()
+    ns = {"s": "http://www.w3.org/2000/svg"}
+    assert diagram.tag == "{http://www.w3.org/2000/svg}svg"
+    assert [g.attrib["id"] for g in diagram.findall("s:g", ns)] == [f"stage-{i}" for i in range(1, 9)]
+    assert len(diagram.findall("s:path", ns)) == 7
+    overview = next(i for i, c in enumerate(nb.cells) if c.id == "week07-workflow-overview")
+    assert nb.cells[overview].cell_type == "markdown"
+    assert "https://raw.githubusercontent.com/ValRCS/Digital_Discourse_ETH713_Fall_2020/main/docs/assets/img/week07_llm_workflow.svg" in nb.cells[overview].source
+    assert nb.cells[overview + 1].source.startswith("## 5. Technical aside")
+    print("Week 07 workflow diagram XML, stages, link and notebook placement passed.")
     namespace = {"display": lambda *args: None}
     previous = Path.cwd()
     with tempfile.TemporaryDirectory() as tmp:

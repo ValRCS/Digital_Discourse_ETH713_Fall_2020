@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1115" viewBox="0 0 1100 1115" role="img" aria-labelledby="title description">
+<title id="title">Week 7 — From corpus documents to discourse analysis</title>
+<desc id="description">Eight numbered stages in a serpentine flow: corpus and metadata, document selection, prompt and output contract, Python request construction, HTTPS authentication, OpenRouter gateway and remote model provider, JSON response parsing and validation, Pandas analysis. The API key remains separate from the request body.</desc>
+<defs><style>
+text { font-family: Arial, Helvetica, sans-serif; fill:#152b3e }
+.title { font-size:34px; font-weight:700 }
+.subtitle { font-size:19px; fill:#43546a }
+.number { font-size:18px; font-weight:700; fill:#fff; text-anchor:middle }
+.phase { font-size:15px; font-weight:700; letter-spacing:.8px }
+.heading { font-size:26px; font-weight:700 }
+.body { font-size:20px }
+.foot { font-size:17px }
+</style><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4.5 L0 9 Z" fill="#43546a"/></marker></defs>
+<rect width="1100" height="1115" rx="12" fill="#ffffff"/>
+<text x="32" y="48" class="title">From corpus documents to discourse analysis</text>
+<text x="32" y="80" class="subtitle">Week 7 · Follow the numbered arrows: preparation → inference → analysis</text>
+<g id="stage-1" transform="translate(32 120)">
+<rect width="488" height="196" rx="14" fill="#eaf4fb" stroke="#24638c" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#16435e"/><text x="29" y="33" class="number">1</text>
+<text x="53" y="33" class="phase" fill="#16435e">RESEARCH INPUT</text>
+<text x="20" y="69" class="heading">Corpus and metadata</text>
+<text x="20" y="101" class="body">Documents: English + Latvian</text>
+<text x="20" y="126" class="body">Stable ID, text, source, year, genre</text>
+<text x="20" y="151" class="body">Select balanced 8 or full 48 texts</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#24638c" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#16435e">Keep original records locally.</text>
+</g>
+<g id="stage-2" transform="translate(580 120)">
+<rect width="488" height="196" rx="14" fill="#eaf4fb" stroke="#24638c" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#16435e"/><text x="29" y="33" class="number">2</text>
+<text x="53" y="33" class="phase" fill="#16435e">RESEARCH DESIGN</text>
+<text x="20" y="69" class="heading">Select one document</text>
+<text x="20" y="101" class="body">Read the source; predict the label</text>
+<text x="20" y="126" class="body">Keep its ID for the later join</text>
+<text x="20" y="151" class="body">Treat the document as data</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#24638c" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#16435e">Do not send reference labels.</text>
+</g>
+<g id="stage-3" transform="translate(580 364)">
+<rect width="488" height="196" rx="14" fill="#eaf4fb" stroke="#24638c" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#16435e"/><text x="29" y="33" class="number">3</text>
+<text x="53" y="33" class="phase" fill="#16435e">TASK DEFINITION</text>
+<text x="20" y="69" class="heading">Prompt and output contract</text>
+<text x="20" y="101" class="body">System: task, labels, evidence rules</text>
+<text x="20" y="126" class="body">User: document text + language</text>
+<text x="20" y="151" class="body">Optional few-shot and JSON Schema</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#24638c" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#16435e">Codebook defines the interpretation.</text>
+</g>
+<g id="stage-4" transform="translate(32 364)">
+<rect width="488" height="196" rx="14" fill="#eaf4fb" stroke="#24638c" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#16435e"/><text x="29" y="33" class="number">4</text>
+<text x="53" y="33" class="phase" fill="#16435e">PYTHON / JSON</text>
+<text x="20" y="69" class="heading">Build the request</text>
+<text x="20" y="101" class="body">Python dict: model, messages</text>
+<text x="20" y="126" class="body">max_tokens; optional response_format</text>
+<text x="20" y="151" class="body">requests serializes dict to JSON</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#24638c" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#16435e">Preview the payload before sending.</text>
+</g>
+<g id="stage-5" transform="translate(32 608)">
+<rect width="488" height="196" rx="14" fill="#f2edfc" stroke="#7353aa" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#4c347b"/><text x="29" y="33" class="number">5</text>
+<text x="53" y="33" class="phase" fill="#4c347b">HTTPS / AUTHENTICATION</text>
+<text x="20" y="69" class="heading">Send one API request</text>
+<text x="20" y="101" class="body">POST /api/v1/chat/completions</text>
+<text x="20" y="126" class="body">API key in Authorization header</text>
+<text x="20" y="151" class="body">Colab Secrets → runtime memory</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#7353aa" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#4c347b">Key is separate from the JSON body.</text>
+</g>
+<g id="stage-6" transform="translate(580 608)">
+<rect width="488" height="196" rx="14" fill="#f2edfc" stroke="#7353aa" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#4c347b"/><text x="29" y="33" class="number">6</text>
+<text x="53" y="33" class="phase" fill="#4c347b">REMOTE INFERENCE</text>
+<text x="20" y="69" class="heading">OpenRouter gateway</text>
+<text x="20" y="101" class="body">Routes request → selected provider</text>
+<text x="20" y="126" class="body">Provider runs the requested LLM</text>
+<text x="20" y="151" class="body">OpenRouter returns JSON envelope</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#7353aa" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#4c347b">Gateway ≠ model. Log returned model.</text>
+</g>
+<g id="stage-7" transform="translate(580 852)">
+<rect width="488" height="196" rx="14" fill="#e9f5ee" stroke="#29764d" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#1c5236"/><text x="29" y="33" class="number">7</text>
+<text x="53" y="33" class="phase" fill="#1c5236">PYTHON / VALIDATION</text>
+<text x="20" y="69" class="heading">Parse and validate</text>
+<text x="20" y="101" class="body">response.json() → Python dict</text>
+<text x="20" y="126" class="body">choices[0].message.content → string</text>
+<text x="20" y="151" class="body">json.loads(content) for structured output</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#29764d" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#1c5236">Check schema, evidence, and failures.</text>
+</g>
+<g id="stage-8" transform="translate(32 852)">
+<rect width="488" height="196" rx="14" fill="#e9f5ee" stroke="#29764d" stroke-width="2"/>
+<circle cx="29" cy="27" r="15" fill="#1c5236"/><text x="29" y="33" class="number">8</text>
+<text x="53" y="33" class="phase" fill="#1c5236">RESEARCH DATA</text>
+<text x="20" y="69" class="heading">Analysis with Pandas</text>
+<text x="20" y="101" class="body">Collect annotations by document ID</text>
+<text x="20" y="126" class="body">Join with original metadata</text>
+<text x="20" y="151" class="body">Compare groups, evaluate, interpret</text>
+<line x1="20" x2="468" y1="163" y2="163" stroke="#29764d" stroke-opacity=".35"/>
+<text x="20" y="184" class="foot" fill="#1c5236">Structured output is not ground truth.</text>
+</g>
+<path d="M 520 218 H 572" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 824 316 V 356" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 580 462 H 528" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 276 560 V 600" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 520 706 H 572" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 824 804 V 844" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 580 950 H 528" fill="none" stroke="#43546a" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="32" y="1081" class="subtitle">Repeat steps 2–7 for each document; in offline mode use illustrative fixtures, not a live API.</text>
+</svg>
