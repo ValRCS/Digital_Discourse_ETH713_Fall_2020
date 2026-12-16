@@ -1,0 +1,344 @@
+{
+  "mode": "live_exploratory_pilot",
+  "retrieved_at": "2026-12-16T13:08:08.771235+00:00",
+  "seed": 20261216,
+  "search_query": "AI coding",
+  "min_reported_comments": 10,
+  "candidate_count": 150,
+  "selected_count": 4,
+  "search_coverage": [
+    {
+      "year": 2024,
+      "quarter": 1,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 27,
+      "reported_pages": 1,
+      "found": 27
+    },
+    {
+      "year": 2024,
+      "quarter": 3,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 23,
+      "reported_pages": 1,
+      "found": 23
+    },
+    {
+      "year": 2025,
+      "quarter": 1,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 52,
+      "reported_pages": 2,
+      "found": 50
+    },
+    {
+      "year": 2025,
+      "quarter": 3,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 110,
+      "reported_pages": 3,
+      "found": 50
+    }
+  ],
+  "thread_audit": [
+    {
+      "year": 2024,
+      "quarter": 1,
+      "visited": 30,
+      "eligible": 26,
+      "sampled": 20,
+      "pending": 24,
+      "failed": 0,
+      "status": "incomplete",
+      "exclusions": {
+        "deleted_or_dead": 4
+      }
+    },
+    {
+      "year": 2024,
+      "quarter": 3,
+      "visited": 30,
+      "eligible": 28,
+      "sampled": 20,
+      "pending": 29,
+      "failed": 0,
+      "status": "incomplete",
+      "exclusions": {
+        "deleted_or_dead": 2
+      }
+    },
+    {
+      "year": 2025,
+      "quarter": 1,
+      "visited": 30,
+      "eligible": 30,
+      "sampled": 20,
+      "pending": 66,
+      "failed": 0,
+      "status": "incomplete",
+      "exclusions": {}
+    },
+    {
+      "year": 2025,
+      "quarter": 3,
+      "visited": 20,
+      "eligible": 18,
+      "sampled": 18,
+      "pending": 0,
+      "failed": 0,
+      "status": "ok",
+      "exclusions": {
+        "deleted_or_dead": 2
+      }
+    }
+  ],
+  "http_attempts": 118,
+  "request_statistics": {
+    "ok": 118
+  },
+  "cohorts": [
+    {
+      "year": 2024,
+      "threads": 2,
+      "comments": 40,
+      "tokens": 4240,
+      "quoted": 3,
+      "code": 1,
+      "duplicate_text_flags": 0,
+      "terms": {
+        "ai": {
+          "count": 32,
+          "per1000": 7.5472,
+          "thread_mean_per1000": 7.0935
+        },
+        "assistant": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "agent": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "agents": {
+          "count": 1,
+          "per1000": 0.2358,
+          "thread_mean_per1000": 0.2207
+        },
+        "copilot": {
+          "count": 5,
+          "per1000": 1.1792,
+          "thread_mean_per1000": 1.1033
+        },
+        "developer": {
+          "count": 1,
+          "per1000": 0.2358,
+          "thread_mean_per1000": 0.2207
+        },
+        "developers": {
+          "count": 6,
+          "per1000": 1.4151,
+          "thread_mean_per1000": 1.5198
+        },
+        "programmer": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "programmers": {
+          "count": 2,
+          "per1000": 0.4717,
+          "thread_mean_per1000": 0.5066
+        },
+        "productivity": {
+          "count": 2,
+          "per1000": 0.4717,
+          "thread_mean_per1000": 0.4413
+        },
+        "trust": {
+          "count": 3,
+          "per1000": 0.7075,
+          "thread_mean_per1000": 0.662
+        },
+        "review": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "test": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "testing": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "error": {
+          "count": 3,
+          "per1000": 0.7075,
+          "thread_mean_per1000": 0.6946
+        },
+        "errors": {
+          "count": 1,
+          "per1000": 0.2358,
+          "thread_mean_per1000": 0.2207
+        },
+        "autonomous": {
+          "count": 1,
+          "per1000": 0.2358,
+          "thread_mean_per1000": 0.2207
+        },
+        "autonomy": {
+          "count": 4,
+          "per1000": 0.9434,
+          "thread_mean_per1000": 0.9805
+        },
+        "human": {
+          "count": 5,
+          "per1000": 1.1792,
+          "thread_mean_per1000": 1.1033
+        },
+        "can": {
+          "count": 27,
+          "per1000": 6.3679,
+          "thread_mean_per1000": 6.2188
+        },
+        "must": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "threads": 2,
+      "comments": 38,
+      "tokens": 4334,
+      "quoted": 3,
+      "code": 0,
+      "duplicate_text_flags": 0,
+      "terms": {
+        "ai": {
+          "count": 17,
+          "per1000": 3.9225,
+          "thread_mean_per1000": 4.3813
+        },
+        "assistant": {
+          "count": 1,
+          "per1000": 0.2307,
+          "thread_mean_per1000": 0.2648
+        },
+        "agent": {
+          "count": 2,
+          "per1000": 0.4615,
+          "thread_mean_per1000": 0.4088
+        },
+        "agents": {
+          "count": 1,
+          "per1000": 0.2307,
+          "thread_mean_per1000": 0.2044
+        },
+        "copilot": {
+          "count": 2,
+          "per1000": 0.4615,
+          "thread_mean_per1000": 0.4088
+        },
+        "developer": {
+          "count": 2,
+          "per1000": 0.4615,
+          "thread_mean_per1000": 0.4088
+        },
+        "developers": {
+          "count": 1,
+          "per1000": 0.2307,
+          "thread_mean_per1000": 0.2044
+        },
+        "programmer": {
+          "count": 2,
+          "per1000": 0.4615,
+          "thread_mean_per1000": 0.4692
+        },
+        "programmers": {
+          "count": 1,
+          "per1000": 0.2307,
+          "thread_mean_per1000": 0.2044
+        },
+        "productivity": {
+          "count": 2,
+          "per1000": 0.4615,
+          "thread_mean_per1000": 0.4088
+        },
+        "trust": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "review": {
+          "count": 6,
+          "per1000": 1.3844,
+          "thread_mean_per1000": 1.4077
+        },
+        "test": {
+          "count": 3,
+          "per1000": 0.6922,
+          "thread_mean_per1000": 0.6737
+        },
+        "testing": {
+          "count": 1,
+          "per1000": 0.2307,
+          "thread_mean_per1000": 0.2044
+        },
+        "error": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "errors": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "autonomous": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "autonomy": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "human": {
+          "count": 5,
+          "per1000": 1.1537,
+          "thread_mean_per1000": 1.3242
+        },
+        "can": {
+          "count": 19,
+          "per1000": 4.3839,
+          "thread_mean_per1000": 4.3068
+        },
+        "must": {
+          "count": 1,
+          "per1000": 0.2307,
+          "thread_mean_per1000": 0.2044
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "First-page title screen and minimum 10 indexed comments; active discussions only, not independently reviewed or representative.",
+    "Bounded breadth-first retrieval may overrepresent early/display-ordered comments.",
+    "No language screening or human frame annotation; lexical evidence only.",
+    "Code/explicit blockquotes excluded; plain-text quotations may remain.",
+    "No comment text, usernames, IDs or arbitrary phrases in this output."
+  ]
+}

@@ -27,3 +27,18 @@ GitHub Actions runs offline checks and a bounded real API pilot, exporting only 
 - [Research design](research_design.md)
 
 - [First actual pilot results and protocol correction](pilot_2026-12-16.md)
+
+## Screened empirical workflow (implementation, not a completed study)
+
+Use a private workspace (the default `private_data/` is gitignored). Review API/source terms and institutional ethics before proceeding. The discovery and traversal budgets are explicit and may leave gaps. Do not ignore them.
+
+```bash
+python hn_pipeline.py discover --cache private_data/cache --output private_data/candidates.json --budget 500
+python full_study.py story-review
+# Complete private_data/story_review.csv (include/exclude; reasons for exclusions).
+python full_study.py collect --budget 2000 --max-items 500
+# Inspect collected.json audit; complete comment_review.csv for language/relevance.
+python full_study.py analyze
+```
+
+If discovery or traversal is incomplete, inspect the audit and only use `--allow-incomplete` when explicitly accepting the resulting limits; never present the result as complete. The selection cap (40 per thread) is applied **after** comment review. The analysis refuses empty cohorts. Run `python -m unittest -v test_full_study` for offline regression checks. The notebook's `full_local` mode reads the screened private snapshot; review outputs before sharing.

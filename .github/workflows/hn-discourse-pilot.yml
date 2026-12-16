@@ -5,6 +5,8 @@ on:
     paths:
       - 'research_examples/ai_programming_discourse/hn_pipeline.py'
       - 'research_examples/ai_programming_discourse/test_pipeline.py'
+      - 'research_examples/ai_programming_discourse/full_study.py'
+      - 'research_examples/ai_programming_discourse/test_full_study.py'
       - 'research_examples/ai_programming_discourse/AI_Programming_Discourse_HackerNews_2026.ipynb'
       - 'research_examples/ai_programming_discourse/requirements.txt'
       - '.github/workflows/hn-discourse-pilot.yml'
@@ -28,7 +30,7 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - name: Offline pipeline and notebook checks
         run: |
-          python -m unittest -v test_pipeline
+          python -m unittest -v test_pipeline test_full_study
           python - <<'PY'
           import nbformat
           nb = nbformat.read("AI_Programming_Discourse_HackerNews_2026.ipynb", as_version=4)
@@ -41,8 +43,10 @@ jobs:
           print("Notebook synthetic execution passed")
           PY
       - name: Bounded public API feasibility pilot
+        if: github.event_name == 'workflow_dispatch'
         run: python hn_pipeline.py pilot --cache "$RUNNER_TEMP/hn-private-cache" --output "$RUNNER_TEMP/hn-pilot-aggregate.json" --budget 160
       - name: Upload aggregate only
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
         with:
           name: hn-pilot-aggregate
