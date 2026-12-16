@@ -1,0 +1,337 @@
+{
+  "mode": "live_exploratory_pilot",
+  "retrieved_at": "2026-12-16T13:06:31.800669+00:00",
+  "seed": 20261216,
+  "search_query": "AI coding",
+  "candidate_count": 80,
+  "selected_count": 4,
+  "search_coverage": [
+    {
+      "year": 2024,
+      "quarter": 1,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 133,
+      "reported_pages": 7,
+      "found": 20
+    },
+    {
+      "year": 2024,
+      "quarter": 3,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 174,
+      "reported_pages": 9,
+      "found": 20
+    },
+    {
+      "year": 2025,
+      "quarter": 1,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 404,
+      "reported_pages": 21,
+      "found": 20
+    },
+    {
+      "year": 2025,
+      "quarter": 3,
+      "query": "AI coding",
+      "status": "pilot_first_page",
+      "reported_hits": 835,
+      "reported_pages": 42,
+      "found": 20
+    }
+  ],
+  "thread_audit": [
+    {
+      "year": 2024,
+      "quarter": 1,
+      "visited": 1,
+      "eligible": 1,
+      "sampled": 1,
+      "pending": 0,
+      "failed": 0,
+      "status": "ok",
+      "exclusions": {}
+    },
+    {
+      "year": 2024,
+      "quarter": 3,
+      "visited": 0,
+      "eligible": 0,
+      "sampled": 0,
+      "pending": 0,
+      "failed": 0,
+      "status": "ok",
+      "exclusions": {}
+    },
+    {
+      "year": 2025,
+      "quarter": 1,
+      "visited": 0,
+      "eligible": 0,
+      "sampled": 0,
+      "pending": 0,
+      "failed": 0,
+      "status": "ok",
+      "exclusions": {}
+    },
+    {
+      "year": 2025,
+      "quarter": 3,
+      "visited": 0,
+      "eligible": 0,
+      "sampled": 0,
+      "pending": 0,
+      "failed": 0,
+      "status": "ok",
+      "exclusions": {}
+    }
+  ],
+  "http_attempts": 9,
+  "request_statistics": {
+    "ok": 9
+  },
+  "cohorts": [
+    {
+      "year": 2024,
+      "threads": 1,
+      "comments": 1,
+      "tokens": 41,
+      "quoted": 0,
+      "code": 0,
+      "duplicate_text_flags": 0,
+      "terms": {
+        "ai": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "assistant": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "agent": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "agents": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "copilot": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "developer": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "developers": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "programmer": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "programmers": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "productivity": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "trust": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "review": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "test": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "testing": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "error": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "errors": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "autonomous": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "autonomy": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "human": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "can": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        },
+        "must": {
+          "count": 0,
+          "per1000": 0,
+          "thread_mean_per1000": 0
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "threads": 0,
+      "comments": 0,
+      "tokens": 0,
+      "quoted": 0,
+      "code": 0,
+      "duplicate_text_flags": 0,
+      "terms": {
+        "ai": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "assistant": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "agent": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "agents": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "copilot": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "developer": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "developers": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "programmer": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "programmers": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "productivity": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "trust": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "review": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "test": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "testing": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "error": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "errors": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "autonomous": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "autonomy": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "human": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "can": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        },
+        "must": {
+          "count": 0,
+          "per1000": null,
+          "thread_mean_per1000": null
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "First-page title screen, not independently reviewed or representative.",
+    "Bounded breadth-first retrieval may overrepresent early/display-ordered comments.",
+    "No language screening or human frame annotation; lexical evidence only.",
+    "Code/explicit blockquotes excluded; plain-text quotations may remain.",
+    "No comment text, usernames, IDs or arbitrary phrases in this output."
+  ]
+}

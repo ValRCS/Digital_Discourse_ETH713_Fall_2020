@@ -17,6 +17,7 @@ import requests
 
 SEARCH = "https://hn.algolia.com/api/v1/search_by_date"
 ITEM = "https://hacker-news.firebaseio.com/v0/item/{}.json"
+PILOT_MIN_COMMENTS = 10
 QUERIES = ("AI coding", "AI programming", "coding assistant", "Copilot", "AI code generation", "coding agent")
 SEED = 20261216
 DAY = 86400
@@ -119,7 +120,9 @@ def discover(client, pilot=False, max_pages=10):
     candidates, coverage = {}, []
     def window(query, year, quarter, lo, hi):
         params = dict(query=query, tags="story", numericFilters=f"created_at_i>={lo},created_at_i<{hi}",
-                      hitsPerPage=100 if not pilot else 20, page=0)
+                      hitsPerPage=100 if not pilot else 50, page=0)
+        if pilot:
+            params["numericFilters"] += f",num_comments>={PILOT_MIN_COMMENTS}"
         try:
             first = client.get(SEARCH, params)
         except FetchFailure as exc:
@@ -155,7 +158,8 @@ def discover(client, pilot=False, max_pages=10):
             if not lo <= ts < hi:
                 continue
             c = candidates.setdefault(item_id, dict(story_id=item_id, year=year, quarter=quarter,
-                    story_time=ts, title=hit.get("title") or "", queries=[]))
+                    story_time=ts, title=hit.get("title") or "",
+                    reported_comments=hit.get("num_comments"), queries=[]))
             if query not in c["queries"]:
                 c["queries"].append(query)
         coverage.append(dict(year=year, quarter=quarter, query=query, status=status,
@@ -174,7 +178,8 @@ def discover(client, pilot=False, max_pages=10):
 def pilot_candidate(c):
     """Mechanical title screen for the feasibility pilot only, not human relevance review."""
     t = c["title"].lower()
-    return bool(re.search(r"\b(ai|llm|gpt|copilot|claude)\b", t) and
+    return bool(isinstance(c.get("reported_comments"), int) and c["reported_comments"] >= PILOT_MIN_COMMENTS and
+                re.search(r"\b(ai|llm|gpt|copilot|claude)\b", t) and
                 re.search(r"\b(cod\w*|program\w*|develop\w*|software)\b", t))
 
 def select(candidates, pilot=False, decisions=None):
@@ -347,10 +352,10 @@ def run_pilot(cache, output, budget=200):
     records, audit = crawl(client, selected, max_items=30, cap=20)
     df = frame(records)
     result = dict(mode="live_exploratory_pilot", retrieved_at=datetime.now(timezone.utc).isoformat(),
-                  seed=SEED, search_query="AI coding", candidate_count=len(candidates),
+                  seed=SEED, search_query="AI coding", min_reported_comments=PILOT_MIN_COMMENTS, candidate_count=len(candidates),
                   selected_count=len(selected), search_coverage=coverage, thread_audit=audit,
                   http_attempts=client.calls, request_statistics=dict(client.stats), cohorts=analyze(df),
-                  limitations=["First-page title screen, not independently reviewed or representative.",
+                  limitations=["First-page title screen and minimum 10 indexed comments; active discussions only, not independently reviewed or representative.",
                     "Bounded breadth-first retrieval may overrepresent early/display-ordered comments.",
                     "No language screening or human frame annotation; lexical evidence only.",
                     "Code/explicit blockquotes excluded; plain-text quotations may remain.",

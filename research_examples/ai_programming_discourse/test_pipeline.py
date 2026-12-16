@@ -15,7 +15,7 @@ class FakeClient:
     def get(self, url, params=None):
         if url == h.SEARCH:
             return dict(nbPages=1, nbHits=1, exhaustiveNbHits=True, hits=[
-                dict(objectID="1", title="AI coding discussion", created_at_i=h.utc(2024), num_comments=2)])
+                dict(objectID="1", title="AI coding discussion", created_at_i=h.utc(2024), num_comments=20)])
         return self.items[int(url.split("/")[-1].split(".")[0])]
 
 class Tests(unittest.TestCase):
@@ -30,6 +30,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(c), 1)
         self.assertEqual(len(audit), 4)
         self.assertEqual(len(h.select(c, pilot=True)), 1)
+        self.assertEqual(h.select([{**c[0], "reported_comments": 1}], pilot=True), [])
         with self.assertRaises(ValueError): h.select(c)
         self.assertEqual(h.select(c, decisions={"1":"exclude"}), [])
     def test_crawl(self):
