@@ -1,0 +1,4 @@
+private_data/
+__pycache__/
+.ipynb_checkpoints/
+.venv/

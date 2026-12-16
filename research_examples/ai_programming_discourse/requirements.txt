@@ -1,0 +1,6 @@
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+nbformat>=5.10,<6
+ipython>=8,<10

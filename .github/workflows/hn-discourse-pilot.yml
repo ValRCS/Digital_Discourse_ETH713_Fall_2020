@@ -1,0 +1,50 @@
+name: HN discourse acquisition pilot
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research_examples/ai_programming_discourse/hn_pipeline.py'
+      - 'research_examples/ai_programming_discourse/test_pipeline.py'
+      - 'research_examples/ai_programming_discourse/AI_Programming_Discourse_HackerNews_2026.ipynb'
+      - 'research_examples/ai_programming_discourse/requirements.txt'
+      - '.github/workflows/hn-discourse-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: research_examples/ai_programming_discourse
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Offline pipeline and notebook checks
+        run: |
+          python -m unittest -v test_pipeline
+          python - <<'PY'
+          import nbformat
+          nb = nbformat.read("AI_Programming_Discourse_HackerNews_2026.ipynb", as_version=4)
+          nbformat.validate(nb)
+          ns = {"display": lambda *args: None}
+          for i, cell in enumerate(nb.cells):
+              if cell.cell_type == "code":
+                  exec(compile(cell.source, f"cell-{i}", "exec"), ns)
+          assert ns["MODE"] == "synthetic"
+          print("Notebook synthetic execution passed")
+          PY
+      - name: Bounded public API feasibility pilot
+        run: python hn_pipeline.py pilot --cache "$RUNNER_TEMP/hn-private-cache" --output "$RUNNER_TEMP/hn-pilot-aggregate.json" --budget 160
+      - name: Upload aggregate only
+        uses: actions/upload-artifact@v4
+        with:
+          name: hn-pilot-aggregate
+          path: ${{ runner.temp }}/hn-pilot-aggregate.json
+          retention-days: 7

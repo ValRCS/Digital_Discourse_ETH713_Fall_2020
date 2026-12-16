@@ -67,3 +67,5 @@ Voyant
 
 ## Sources
 * https://www.gutenberg.org/
+
+- [Advanced empirical discourse acquisition pilot](research_examples/ai_programming_discourse/README.md) — bounded HN API feasibility study and notebook; full research pending.
