@@ -19,7 +19,7 @@ The static website provides interactive Weeks 01–08, resource links and a play
 
 **Week 07 — Sentiment analysis and LLM-assisted discourse analysis:** [2026 standalone workbook (Version 2.1)](OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/ValRCS/Digital_Discourse_ETH713_Fall_2020/blob/main/OpenAI/LLM_Discourse_Analysis_2026.ipynb) · [Interactive companion (Version 2.2)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/07-sentiment-analysis/index.html) · [Synthetic annotated corpus](docs/datasets/sentiment-analysis/sample_sentiment_corpus.json). Start with the 2026 notebook; [2025 LLM notebook (historical only)](OpenAI/OpenAI.ipynb) is retained for reference.
 
-[Week 08 — Final project (interactive Version 1)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/08-final-project/) · [2026 research companion notebook](Digital_Discourse_Final_Project_2026.ipynb) · [Research templates](docs/datasets/final-project/README.md).
+[Week 08 — Final project (interactive Version 2)](https://valrcs.github.io/Digital_Discourse_ETH713_Fall_2020/lessons/08-final-project/) · [2026 research companion notebook](Digital_Discourse_Final_Project_2026.ipynb) · [Student project template](Digital_Discourse_Project_Template_2026.ipynb) · [Research templates](docs/datasets/final-project/README.md).
 
 ## 2026 technical teaching sequence — DE0823 (legacy ETH713)
 
