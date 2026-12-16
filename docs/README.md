@@ -107,3 +107,7 @@ Pedagogical integration: four visible discourse-research purpose blocks, worked 
 ### Week 08 Version 2 — 16 December 2026
 
 Research integration release: complete worked Pandas notebook, separate student template, shared responsive sidebar, integration and acquisition diagrams, local Markdown/JSON workflow builder, academic writing and qualitative interpretation. Run `node scripts/test_week08.js`, `node scripts/test_week08_workflow.js`, `node scripts/test_lesson_sidebar.js`, `python scripts/test_week08_python.py` (pandas, matplotlib, nbformat, IPython), and `python scripts/check_docs.py`.
+
+### Week 08 Version 3 — 16 December 2026
+
+Five annotated external research examples, sidebar links, an approximate 8/10 Very Good baseline note (existing supplied-data notebook unchanged), and a separate planned empirical Hacker News research design. External pipelines were not run; advanced notebook and empirical results are not yet implemented.
